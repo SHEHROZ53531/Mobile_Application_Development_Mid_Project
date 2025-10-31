@@ -396,7 +396,8 @@ class _SettingsPageState extends State<SettingsPage> {
           const Text("About",
               style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
           const SizedBox(height: 10),
-          const Text(
+          const Text(++
+
             "This is a Flutter project named InspireMe+.\n"
                 "Created by: Shahroz Khalid\n"
                 "Technologies used: Flutter, Dart\n"
